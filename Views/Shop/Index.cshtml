@@ -1,0 +1,20 @@
+@model List<Product>
+
+<h1>Clothing Shop</h1>
+
+<table border="1" cellpadding="10">
+    <tr>
+        <th>Photo</th>
+        <th>Name</th>
+        <th>Price</th>
+    </tr>
+
+    @foreach (var p in Model)
+    {
+        <tr>
+            <td><img src="@p.ImageUrl" width="120" /></td>
+            <td>@p.Name</td>
+            <td>$@p.Price</td>
+        </tr>
+    }
+</table>
